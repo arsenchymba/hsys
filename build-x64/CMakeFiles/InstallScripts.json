@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/work1_cuda/build-x64/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

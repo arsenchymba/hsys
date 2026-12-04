@@ -1,0 +1,5 @@
+C:/work1_cuda/build-x64/CMakeFiles/vector_tests.dir
+C:/work1_cuda/build-x64/CMakeFiles/vector_bench.dir
+C:/work1_cuda/build-x64/CMakeFiles/test.dir
+C:/work1_cuda/build-x64/CMakeFiles/edit_cache.dir
+C:/work1_cuda/build-x64/CMakeFiles/rebuild_cache.dir

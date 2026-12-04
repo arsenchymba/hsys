@@ -1,0 +1,15 @@
+vector_tests_NOT_BUILT 0 0
+VectorExtra.EmptyVectors 1 0.0144731
+VectorExtra.RejectsDifferentSizes 1 0.182918
+VectorExtra.CopySharesStorage 1 0.112535
+DataMemory.DeepCopiesAndMoves 1 0.123194
+RequiredSizes/VectorAddition.MatchesEigen/1 1 0.280716
+RequiredSizes/VectorAddition.MatchesEigen/2 1 0.110529
+RequiredSizes/VectorAddition.MatchesEigen/3 1 0.110963
+RequiredSizes/VectorAddition.MatchesEigen/127 1 0.112766
+RequiredSizes/VectorAddition.MatchesEigen/128 1 0.109819
+RequiredSizes/VectorAddition.MatchesEigen/129 1 0.112981
+RequiredSizes/VectorAddition.MatchesEigen/512 1 0.110566
+RequiredSizes/VectorAddition.MatchesEigen/1024 1 0.110877
+RequiredSizes/VectorAddition.MatchesEigen/1029 1 0.119949
+---

@@ -1,0 +1,10 @@
+# ninja log v7
+24	1275	8179089553677269	CMakeFiles/vector_bench.dir/benchmarks/eigen_bench.cpp.obj	a2cad7af23f2a20b
+14	3090	8179089553567733	CMakeFiles/vector_bench.dir/benchmarks/vector_bench.cu.obj	6f16f93d24017257
+3091	3512	8179089584350234	vector_bench.exe	9a9dbb6dd7293d4d
+2	6152	8179089553457713	CMakeFiles/vector_tests.dir/tests/vector_tests.cu.obj	d9f9e6185413ee1
+1	7898	8179097420778779	build.ninja	d0d3c1eef1676563
+1	7898	8179097420778779	C:/work1_cuda/build-x64/cmake_install.cmake	d0d3c1eef1676563
+1	7898	8179097420778779	C:/work1_cuda/build-x64/CTestTestfile.cmake	d0d3c1eef1676563
+17	863	8179097421212727	CMakeFiles/vector_tests.dir/tests/test_main.cpp.obj	e43456c3d62fc9cd
+864	1300	8179097429675812	vector_tests.exe	29b9cda6adab2f7e

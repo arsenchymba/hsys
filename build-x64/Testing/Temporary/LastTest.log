@@ -1,0 +1,341 @@
+Start testing: Dec 02 17:15 RTZ 6 (çèìà)
+----------------------------------------------------------
+1/13 Testing: VectorExtra.EmptyVectors
+1/13 Test: VectorExtra.EmptyVectors
+Command: "C:/work1_cuda/build-x64/vector_tests.exe" "--gtest_filter=VectorExtra.EmptyVectors" "--gtest_also_run_disabled_tests"
+Directory: C:/work1_cuda/build-x64
+"VectorExtra.EmptyVectors" start time: Dec 02 17:15 RTZ 6 (çèìà)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VectorExtra.EmptyVectors
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VectorExtra
+[ RUN      ] VectorExtra.EmptyVectors
+[       OK ] VectorExtra.EmptyVectors (0 ms)
+[----------] 1 test from VectorExtra (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"VectorExtra.EmptyVectors" end time: Dec 02 17:15 RTZ 6 (çèìà)
+"VectorExtra.EmptyVectors" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/13 Testing: VectorExtra.RejectsDifferentSizes
+2/13 Test: VectorExtra.RejectsDifferentSizes
+Command: "C:/work1_cuda/build-x64/vector_tests.exe" "--gtest_filter=VectorExtra.RejectsDifferentSizes" "--gtest_also_run_disabled_tests"
+Directory: C:/work1_cuda/build-x64
+"VectorExtra.RejectsDifferentSizes" start time: Dec 02 17:15 RTZ 6 (çèìà)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VectorExtra.RejectsDifferentSizes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VectorExtra
+[ RUN      ] VectorExtra.RejectsDifferentSizes
+[       OK ] VectorExtra.RejectsDifferentSizes (150 ms)
+[----------] 1 test from VectorExtra (150 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (150 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.18 sec
+----------------------------------------------------------
+Test Passed.
+"VectorExtra.RejectsDifferentSizes" end time: Dec 02 17:15 RTZ 6 (çèìà)
+"VectorExtra.RejectsDifferentSizes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/13 Testing: VectorExtra.CopySharesStorage
+3/13 Test: VectorExtra.CopySharesStorage
+Command: "C:/work1_cuda/build-x64/vector_tests.exe" "--gtest_filter=VectorExtra.CopySharesStorage" "--gtest_also_run_disabled_tests"
+Directory: C:/work1_cuda/build-x64
+"VectorExtra.CopySharesStorage" start time: Dec 02 17:15 RTZ 6 (çèìà)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VectorExtra.CopySharesStorage
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VectorExtra
+[ RUN      ] VectorExtra.CopySharesStorage
+[       OK ] VectorExtra.CopySharesStorage (81 ms)
+[----------] 1 test from VectorExtra (81 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (81 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.11 sec
+----------------------------------------------------------
+Test Passed.
+"VectorExtra.CopySharesStorage" end time: Dec 02 17:15 RTZ 6 (çèìà)
+"VectorExtra.CopySharesStorage" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/13 Testing: DataMemory.DeepCopiesAndMoves
+4/13 Test: DataMemory.DeepCopiesAndMoves
+Command: "C:/work1_cuda/build-x64/vector_tests.exe" "--gtest_filter=DataMemory.DeepCopiesAndMoves" "--gtest_also_run_disabled_tests"
+Directory: C:/work1_cuda/build-x64
+"DataMemory.DeepCopiesAndMoves" start time: Dec 02 17:15 RTZ 6 (çèìà)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = DataMemory.DeepCopiesAndMoves
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DataMemory
+[ RUN      ] DataMemory.DeepCopiesAndMoves
+[       OK ] DataMemory.DeepCopiesAndMoves (89 ms)
+[----------] 1 test from DataMemory (89 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (89 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.12 sec
+----------------------------------------------------------
+Test Passed.
+"DataMemory.DeepCopiesAndMoves" end time: Dec 02 17:15 RTZ 6 (çèìà)
+"DataMemory.DeepCopiesAndMoves" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/13 Testing: RequiredSizes/VectorAddition.MatchesEigen/1
+5/13 Test: RequiredSizes/VectorAddition.MatchesEigen/1
+Command: "C:/work1_cuda/build-x64/vector_tests.exe" "--gtest_filter=RequiredSizes/VectorAddition.MatchesEigen/0" "--gtest_also_run_disabled_tests"
+Directory: C:/work1_cuda/build-x64
+"RequiredSizes/VectorAddition.MatchesEigen/1" start time: Dec 02 17:15 RTZ 6 (çèìà)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = RequiredSizes/VectorAddition.MatchesEigen/0
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RequiredSizes/VectorAddition
+[ RUN      ] RequiredSizes/VectorAddition.MatchesEigen/0
+[       OK ] RequiredSizes/VectorAddition.MatchesEigen/0 (247 ms)
+[----------] 1 test from RequiredSizes/VectorAddition (247 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (247 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.28 sec
+----------------------------------------------------------
+Test Passed.
+"RequiredSizes/VectorAddition.MatchesEigen/1" end time: Dec 02 17:15 RTZ 6 (çèìà)
+"RequiredSizes/VectorAddition.MatchesEigen/1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/13 Testing: RequiredSizes/VectorAddition.MatchesEigen/2
+6/13 Test: RequiredSizes/VectorAddition.MatchesEigen/2
+Command: "C:/work1_cuda/build-x64/vector_tests.exe" "--gtest_filter=RequiredSizes/VectorAddition.MatchesEigen/1" "--gtest_also_run_disabled_tests"
+Directory: C:/work1_cuda/build-x64
+"RequiredSizes/VectorAddition.MatchesEigen/2" start time: Dec 02 17:15 RTZ 6 (çèìà)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = RequiredSizes/VectorAddition.MatchesEigen/1
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RequiredSizes/VectorAddition
+[ RUN      ] RequiredSizes/VectorAddition.MatchesEigen/1
+[       OK ] RequiredSizes/VectorAddition.MatchesEigen/1 (79 ms)
+[----------] 1 test from RequiredSizes/VectorAddition (79 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (79 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.11 sec
+----------------------------------------------------------
+Test Passed.
+"RequiredSizes/VectorAddition.MatchesEigen/2" end time: Dec 02 17:15 RTZ 6 (çèìà)
+"RequiredSizes/VectorAddition.MatchesEigen/2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/13 Testing: RequiredSizes/VectorAddition.MatchesEigen/3
+7/13 Test: RequiredSizes/VectorAddition.MatchesEigen/3
+Command: "C:/work1_cuda/build-x64/vector_tests.exe" "--gtest_filter=RequiredSizes/VectorAddition.MatchesEigen/2" "--gtest_also_run_disabled_tests"
+Directory: C:/work1_cuda/build-x64
+"RequiredSizes/VectorAddition.MatchesEigen/3" start time: Dec 02 17:15 RTZ 6 (çèìà)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = RequiredSizes/VectorAddition.MatchesEigen/2
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RequiredSizes/VectorAddition
+[ RUN      ] RequiredSizes/VectorAddition.MatchesEigen/2
+[       OK ] RequiredSizes/VectorAddition.MatchesEigen/2 (79 ms)
+[----------] 1 test from RequiredSizes/VectorAddition (79 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (80 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.11 sec
+----------------------------------------------------------
+Test Passed.
+"RequiredSizes/VectorAddition.MatchesEigen/3" end time: Dec 02 17:15 RTZ 6 (çèìà)
+"RequiredSizes/VectorAddition.MatchesEigen/3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/13 Testing: RequiredSizes/VectorAddition.MatchesEigen/127
+8/13 Test: RequiredSizes/VectorAddition.MatchesEigen/127
+Command: "C:/work1_cuda/build-x64/vector_tests.exe" "--gtest_filter=RequiredSizes/VectorAddition.MatchesEigen/3" "--gtest_also_run_disabled_tests"
+Directory: C:/work1_cuda/build-x64
+"RequiredSizes/VectorAddition.MatchesEigen/127" start time: Dec 02 17:15 RTZ 6 (çèìà)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = RequiredSizes/VectorAddition.MatchesEigen/3
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RequiredSizes/VectorAddition
+[ RUN      ] RequiredSizes/VectorAddition.MatchesEigen/3
+[       OK ] RequiredSizes/VectorAddition.MatchesEigen/3 (80 ms)
+[----------] 1 test from RequiredSizes/VectorAddition (80 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (80 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.11 sec
+----------------------------------------------------------
+Test Passed.
+"RequiredSizes/VectorAddition.MatchesEigen/127" end time: Dec 02 17:15 RTZ 6 (çèìà)
+"RequiredSizes/VectorAddition.MatchesEigen/127" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/13 Testing: RequiredSizes/VectorAddition.MatchesEigen/128
+9/13 Test: RequiredSizes/VectorAddition.MatchesEigen/128
+Command: "C:/work1_cuda/build-x64/vector_tests.exe" "--gtest_filter=RequiredSizes/VectorAddition.MatchesEigen/4" "--gtest_also_run_disabled_tests"
+Directory: C:/work1_cuda/build-x64
+"RequiredSizes/VectorAddition.MatchesEigen/128" start time: Dec 02 17:15 RTZ 6 (çèìà)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = RequiredSizes/VectorAddition.MatchesEigen/4
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RequiredSizes/VectorAddition
+[ RUN      ] RequiredSizes/VectorAddition.MatchesEigen/4
+[       OK ] RequiredSizes/VectorAddition.MatchesEigen/4 (80 ms)
+[----------] 1 test from RequiredSizes/VectorAddition (80 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (80 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.11 sec
+----------------------------------------------------------
+Test Passed.
+"RequiredSizes/VectorAddition.MatchesEigen/128" end time: Dec 02 17:15 RTZ 6 (çèìà)
+"RequiredSizes/VectorAddition.MatchesEigen/128" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/13 Testing: RequiredSizes/VectorAddition.MatchesEigen/129
+10/13 Test: RequiredSizes/VectorAddition.MatchesEigen/129
+Command: "C:/work1_cuda/build-x64/vector_tests.exe" "--gtest_filter=RequiredSizes/VectorAddition.MatchesEigen/5" "--gtest_also_run_disabled_tests"
+Directory: C:/work1_cuda/build-x64
+"RequiredSizes/VectorAddition.MatchesEigen/129" start time: Dec 02 17:15 RTZ 6 (çèìà)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = RequiredSizes/VectorAddition.MatchesEigen/5
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RequiredSizes/VectorAddition
+[ RUN      ] RequiredSizes/VectorAddition.MatchesEigen/5
+[       OK ] RequiredSizes/VectorAddition.MatchesEigen/5 (80 ms)
+[----------] 1 test from RequiredSizes/VectorAddition (80 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (80 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.11 sec
+----------------------------------------------------------
+Test Passed.
+"RequiredSizes/VectorAddition.MatchesEigen/129" end time: Dec 02 17:15 RTZ 6 (çèìà)
+"RequiredSizes/VectorAddition.MatchesEigen/129" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/13 Testing: RequiredSizes/VectorAddition.MatchesEigen/512
+11/13 Test: RequiredSizes/VectorAddition.MatchesEigen/512
+Command: "C:/work1_cuda/build-x64/vector_tests.exe" "--gtest_filter=RequiredSizes/VectorAddition.MatchesEigen/6" "--gtest_also_run_disabled_tests"
+Directory: C:/work1_cuda/build-x64
+"RequiredSizes/VectorAddition.MatchesEigen/512" start time: Dec 02 17:15 RTZ 6 (çèìà)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = RequiredSizes/VectorAddition.MatchesEigen/6
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RequiredSizes/VectorAddition
+[ RUN      ] RequiredSizes/VectorAddition.MatchesEigen/6
+[       OK ] RequiredSizes/VectorAddition.MatchesEigen/6 (78 ms)
+[----------] 1 test from RequiredSizes/VectorAddition (78 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (78 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.11 sec
+----------------------------------------------------------
+Test Passed.
+"RequiredSizes/VectorAddition.MatchesEigen/512" end time: Dec 02 17:15 RTZ 6 (çèìà)
+"RequiredSizes/VectorAddition.MatchesEigen/512" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/13 Testing: RequiredSizes/VectorAddition.MatchesEigen/1024
+12/13 Test: RequiredSizes/VectorAddition.MatchesEigen/1024
+Command: "C:/work1_cuda/build-x64/vector_tests.exe" "--gtest_filter=RequiredSizes/VectorAddition.MatchesEigen/7" "--gtest_also_run_disabled_tests"
+Directory: C:/work1_cuda/build-x64
+"RequiredSizes/VectorAddition.MatchesEigen/1024" start time: Dec 02 17:15 RTZ 6 (çèìà)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = RequiredSizes/VectorAddition.MatchesEigen/7
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RequiredSizes/VectorAddition
+[ RUN      ] RequiredSizes/VectorAddition.MatchesEigen/7
+[       OK ] RequiredSizes/VectorAddition.MatchesEigen/7 (79 ms)
+[----------] 1 test from RequiredSizes/VectorAddition (79 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (79 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.11 sec
+----------------------------------------------------------
+Test Passed.
+"RequiredSizes/VectorAddition.MatchesEigen/1024" end time: Dec 02 17:15 RTZ 6 (çèìà)
+"RequiredSizes/VectorAddition.MatchesEigen/1024" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/13 Testing: RequiredSizes/VectorAddition.MatchesEigen/1029
+13/13 Test: RequiredSizes/VectorAddition.MatchesEigen/1029
+Command: "C:/work1_cuda/build-x64/vector_tests.exe" "--gtest_filter=RequiredSizes/VectorAddition.MatchesEigen/8" "--gtest_also_run_disabled_tests"
+Directory: C:/work1_cuda/build-x64
+"RequiredSizes/VectorAddition.MatchesEigen/1029" start time: Dec 02 17:15 RTZ 6 (çèìà)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = RequiredSizes/VectorAddition.MatchesEigen/8
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RequiredSizes/VectorAddition
+[ RUN      ] RequiredSizes/VectorAddition.MatchesEigen/8
+[       OK ] RequiredSizes/VectorAddition.MatchesEigen/8 (85 ms)
+[----------] 1 test from RequiredSizes/VectorAddition (85 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (85 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.12 sec
+----------------------------------------------------------
+Test Passed.
+"RequiredSizes/VectorAddition.MatchesEigen/1029" end time: Dec 02 17:15 RTZ 6 (çèìà)
+"RequiredSizes/VectorAddition.MatchesEigen/1029" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 02 17:15 RTZ 6 (çèìà)

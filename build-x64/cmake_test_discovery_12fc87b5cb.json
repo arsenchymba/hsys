@@ -1,0 +1,98 @@
+{
+  "tests": 13,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "VectorExtra",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "EmptyVectors",
+          "file": "C:\\work1_cuda\\tests\\vector_tests.cu",
+          "line": 39
+        },
+        {
+          "name": "RejectsDifferentSizes",
+          "file": "C:\\work1_cuda\\tests\\vector_tests.cu",
+          "line": 44
+        },
+        {
+          "name": "CopySharesStorage",
+          "file": "C:\\work1_cuda\\tests\\vector_tests.cu",
+          "line": 49
+        }
+      ]
+    },
+    {
+      "name": "DataMemory",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "DeepCopiesAndMoves",
+          "file": "C:\\work1_cuda\\tests\\vector_tests.cu",
+          "line": 56
+        }
+      ]
+    },
+    {
+      "name": "RequiredSizes\/VectorAddition",
+      "tests": 9,
+      "testsuite": [
+        {
+          "name": "MatchesEigen\/0",
+          "value_param": "1",
+          "file": "C:\\work1_cuda\\tests\\vector_tests.cu",
+          "line": 15
+        },
+        {
+          "name": "MatchesEigen\/1",
+          "value_param": "2",
+          "file": "C:\\work1_cuda\\tests\\vector_tests.cu",
+          "line": 15
+        },
+        {
+          "name": "MatchesEigen\/2",
+          "value_param": "3",
+          "file": "C:\\work1_cuda\\tests\\vector_tests.cu",
+          "line": 15
+        },
+        {
+          "name": "MatchesEigen\/3",
+          "value_param": "127",
+          "file": "C:\\work1_cuda\\tests\\vector_tests.cu",
+          "line": 15
+        },
+        {
+          "name": "MatchesEigen\/4",
+          "value_param": "128",
+          "file": "C:\\work1_cuda\\tests\\vector_tests.cu",
+          "line": 15
+        },
+        {
+          "name": "MatchesEigen\/5",
+          "value_param": "129",
+          "file": "C:\\work1_cuda\\tests\\vector_tests.cu",
+          "line": 15
+        },
+        {
+          "name": "MatchesEigen\/6",
+          "value_param": "512",
+          "file": "C:\\work1_cuda\\tests\\vector_tests.cu",
+          "line": 15
+        },
+        {
+          "name": "MatchesEigen\/7",
+          "value_param": "1024",
+          "file": "C:\\work1_cuda\\tests\\vector_tests.cu",
+          "line": 15
+        },
+        {
+          "name": "MatchesEigen\/8",
+          "value_param": "1029",
+          "file": "C:\\work1_cuda\\tests\\vector_tests.cu",
+          "line": 15
+        }
+      ]
+    }
+  ]
+}
