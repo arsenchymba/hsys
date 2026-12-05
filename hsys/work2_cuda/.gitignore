@@ -1,0 +1,9 @@
+/build/
+/build-*/
+/CMakeUserPresets.json
+**/__pycache__/
+*.obj
+*.exe
+/results/*.json
+/results/*.html
+/results/plotly.min.js
